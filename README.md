@@ -30,11 +30,12 @@
 * Django
 * Flask
 
-# 📊 Dashboard Showcase
+# 📊 Projects
 
-## Django CV Generator images
+## Django Project images
 
 ![CV Generator](https://github.com/addy-1922/cv-generator-app/blob/main/Screenshot%202026-07-05%20100027.png?raw=true)
+![Expense-Tracker](https://github.com/addy-1922/Expense-Tracker/blob/main/Screenshot%202026-07-21%20044410.png?raw=true)
 ## Achievements
 ### Leetcode 50-Day Badge
 <p align="Center">
