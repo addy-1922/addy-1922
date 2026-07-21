@@ -17,9 +17,9 @@
 
 ## 📂 Projects
 
-*  Zomato Data Analysis
-*  Flight Price Analysis
-*  Customer Churn Analysis
+*  A Web based CV generator
+*  Ecommerce Platform
+*  Customer Churn Analysis Dashboard
 *  World Literacy Map
 *  Web-Scraper using Django
 
@@ -32,9 +32,9 @@
 
 # 📊 Dashboard Showcase
 
-## Adidas Dashboard
+## Django CV Generator images
 
-![Dashboard](adidas-dashboard.png)
+![CV Generator](https://github.com/addy-1922/cv-generator-app/blob/main/Screenshot%202026-07-05%20100027.png?raw=true)
 ## Achievements
 ### Leetcode 50-Day Badge
 <p align="Center">
