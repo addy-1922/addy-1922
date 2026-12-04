@@ -39,17 +39,11 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 <div align="center">
 
-**Python Programming**
+**Python Programming & Core Concepts**
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
 
-<sub>Python Fundamentals · Python 2 vs Python 3 · Writing Python Code · Operators (Assignment, Comparison, Logical, Membership, Identity & Augmented Assignment) · Conditional Statements (if, elif, else) · for & while Loops · Nested & Multiple Loops</sub>
-
-<br/><br/>
-
-**Python Data Structures & Functions**
-
-<sub>Lists & 2D Lists · Dictionaries · Sets · Strings · Tuples · Built-in Data Structure Operations · Functions · *args & **kwargs · Variable Scope</sub>
+<sub>Python Fundamentals · Python 2 vs Python 3 · Operators · Conditional Statements · for & while Loops · Nested & Multiple Loops · Lists & 2D Lists · Dictionaries · Sets · Strings · Tuples · Functions · *args & **kwargs · Variable Scope</sub>
 
 <br/><br/>
 
@@ -63,7 +57,25 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django"/>
 
-<sub>Django Fundamentals · Virtual Environment Setup · Django Project & App Structure · URLs & Views · Dynamic URL Patterns · Rendering HTML Templates · Template Context · Django Template Engine & Template Tags · ASGI & WSGI</sub>
+<sub>Django Fundamentals · Project & App Structure · URLs & Views · Dynamic URL Patterns · HTML Templates & Context · Template Engine & Tags · Admin Interface · Middleware · User Authentication · Advanced Django · Web Scraping with Django · Elasticsearch Integration · ASGI & WSGI</sub>
+
+<br/><br/>
+
+**Django REST Framework**
+
+<sub>Django REST Framework (DRF) · Serializers · Mixins · Authentication in DRF · ModelViewSets · Actions · Building REST APIs</sub>
+
+<br/><br/>
+
+**Background Tasks, Messaging & Real-Time Applications**
+
+<sub>Celery · RabbitMQ · Kafka with Django · WebSockets · Real-Time Applications</sub>
+
+<br/><br/>
+
+**Testing, Deployment & Application Development**
+
+<sub>Load Testing Django Applications · Django Project Deployment · Dockerizing Django Applications · Full-Stack E-commerce Application Development · Django Interview Preparation</sub>
 
 <br/><br/>
 
