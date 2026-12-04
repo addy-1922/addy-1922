@@ -57,25 +57,25 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django"/>
 
-<sub>Django Fundamentals · Project & App Structure · URLs & Views · Dynamic URL Patterns · HTML Templates & Context · Template Engine & Tags · Admin Interface · Middleware · User Authentication · Advanced Django · Web Scraping with Django · Elasticsearch Integration · ASGI & WSGI</sub>
+<sub>Django Fundamentals · Project & App Structure · URLs & Views · Dynamic URL Patterns · HTML Templates & Context · Template Engine & Tags · Admin Interface · Middleware · User Authentication · Advanced Django Concepts · Web Scraping · Elasticsearch Integration · ASGI & WSGI</sub>
 
 <br/><br/>
 
 **Django REST Framework**
 
-<sub>Django REST Framework (DRF) · Serializers · Mixins · Authentication in DRF · ModelViewSets · Actions · Building REST APIs</sub>
+<sub>Django REST Framework (DRF) · Serializers · Mixins · Authentication · ModelViewSets · ViewSet Actions · REST API Development</sub>
 
 <br/><br/>
 
-**Background Tasks, Messaging & Real-Time Applications**
+**Background Processing, Messaging & WebSockets**
 
-<sub>Celery · RabbitMQ · Kafka with Django · WebSockets · Real-Time Applications</sub>
+<sub>Celery · RabbitMQ · Apache Kafka · WebSockets</sub>
 
 <br/><br/>
 
-**Testing, Deployment & Application Development**
+**Testing, Deployment & Containerization**
 
-<sub>Load Testing Django Applications · Django Project Deployment · Dockerizing Django Applications · Full-Stack E-commerce Application Development · Django Interview Preparation</sub>
+<sub>Load Testing · Django Application Deployment · Docker · Dockerizing Django Applications</sub>
 
 <br/><br/>
 
