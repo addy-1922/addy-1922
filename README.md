@@ -35,30 +35,31 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 ---
 
-<h2 align="center">⚡ Tech Stack & Tools</h2>
+<h2 align="center">⚡ Skills & Technologies</h2>
 
 <div align="center">
 
-**Programming & Web**
+**Python Programming**
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python JavaScript HTML CSS"/>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
 
-**Backend & Databases**
+<sub>Core Python · Operators & Control Flow · Loops · Functions · Args & Kwargs · Scope · Built-in Data Structures · Object-Oriented Programming · Multithreading</sub>
 
-<img src="https://skillicons.dev/icons?i=django,flask,fastapi,postgres,mysql,sqlite,redis&theme=dark" alt="Django Flask FastAPI PostgreSQL MySQL SQLite Redis"/>
+<br/><br/>
 
-**Data Science & AI / ML**
+**Django Development**
 
-<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV"/>
-<br/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django"/>
 
-**Developer Tools & Frontend**
+<sub>Django Fundamentals · Project & App Structure · URLs & Views · Templates · Static Files · ASGI & WSGI</sub>
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,vue&theme=dark" alt="Git GitHub Docker VS Code Vue"/>
+<br/><br/>
+
+**Databases & SQL**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="PostgreSQL MySQL SQLite"/>
+
+<sub>SQL Basics · PostgreSQL · MySQL · Database Connectivity</sub>
 
 </div>
 
