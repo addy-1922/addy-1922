@@ -43,27 +43,37 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
 
-<sub>Core Python · Operators & Control Flow · Loops · Functions · Args & Kwargs · Scope · Built-in Data Structures · Object-Oriented Programming · Multithreading</sub>
+<sub>Python Fundamentals · Python 2 vs Python 3 · Writing Python Code · Operators (Assignment, Comparison, Logical, Membership, Identity & Augmented Assignment) · Conditional Statements (if, elif, else) · for & while Loops · Nested & Multiple Loops</sub>
 
 <br/><br/>
 
-**Django Development**
+**Python Data Structures & Functions**
+
+<sub>Lists & 2D Lists · Dictionaries · Sets · Strings · Tuples · Built-in Data Structure Operations · Functions · *args & **kwargs · Variable Scope</sub>
+
+<br/><br/>
+
+**Object-Oriented Programming & Multithreading**
+
+<sub>Classes & Objects · Constructors · Class Variables & Methods · Inheritance · super() · Method Overriding · Static Methods · Class Methods · Thread Creation & Execution · Passing Arguments to Threads · Creating Threads Using Classes</sub>
+
+<br/><br/>
+
+**Django Web Development**
 
 <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django"/>
 
-<sub>Django Fundamentals · Project & App Structure · URLs & Views · Templates · Static Files · ASGI & WSGI</sub>
+<sub>Django Fundamentals · Virtual Environment Setup · Django Project & App Structure · URLs & Views · Dynamic URL Patterns · Rendering HTML Templates · Template Context · Django Template Engine & Template Tags · ASGI & WSGI</sub>
 
 <br/><br/>
 
-**Databases & SQL**
+**SQL & Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="PostgreSQL MySQL SQLite"/>
 
-<sub>SQL Basics · PostgreSQL · MySQL · Database Connectivity</sub>
+<sub>SQL Basics · Database Setup · Connecting Django with MySQL, PostgreSQL & Other Databases</sub>
 
 </div>
-
----
 
 <h2 align="center">🚀 Featured Projects</h2>
 <p align="center">A few things I've built and deployed.</p>
