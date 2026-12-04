@@ -1,130 +1,186 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0a17,50:12345a,100:2bd9ff&height=190&section=header&text=Aditya%20Naik&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=60&descSize=17" width="100%" alt="Aditya Naik profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090b1a,35:172554,70:075985,100:06b6d4&height=220&section=header&text=ADITYA%20NAIK&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Python%20Backend%20Developer%20%7C%20AI%2FML%20%26%20Data%20Science%20Enthusiast&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Aditya Naik banner"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2BD9FF&center=true&vCenter=true&width=650&lines=Building+backend+applications+with+Python;Django+%7C+DRF+%7C+FastAPI;Exploring+AI%2FML+and+Data+Science;Learning+by+building+real-world+projects" alt="Typing introduction"/>
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+the+backend+behind+useful+products;Python+%7C+Django+%7C+REST+APIs+%7C+FastAPI;AI%2FML+%26+Data+Science+Enthusiast;Turning+data+and+ideas+into+working+solutions;Always+learning.+Always+building." alt="Typing animation"/>
 </a>
 
 <p>
-<a href="https://linkedin.com/in/aditya-naik-5a7b79317"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/addy-1922"><img src="https://img.shields.io/badge/GitHub-addy--1922-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<img src="https://img.shields.io/badge/Location-Pune%2C%20India-ff4f8b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+<a href="https://linkedin.com/in/aditya-naik-5a7b79317"><img src="https://img.shields.io/badge/LINKEDIN-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/addy-1922"><img src="https://img.shields.io/badge/GITHUB-addy--1922-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/BASED%20IN-Pune%2C%20India-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pune India"/>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=addy-1922&style=flat-square&color=0e7490&label=PROFILE+VIEWS" alt="Profile views"/>
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">👋 Hey there, I'm Aditya!</h2>
 
-- 🎓 Final-year **B.E. Electronics & Computer Engineering** student — graduating in 2027.
-- 🐍 Focused on **Python backend development** with Django and Django REST Framework.
-- ⚡ Exploring **FastAPI, PostgreSQL, Redis, Celery and WebSockets**.
-- 🤖 Interested in **AI/ML, Data Science and intelligent applications**.
-- 🧩 I enjoy turning ideas into useful applications and learning by building.
+<p align="center">
+  <em>Curious engineer. Backend builder. AI & Data Science enthusiast.</em>
+</p>
+
+I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who enjoys building practical software and exploring how data and intelligent systems can solve real-world problems.
+
+- 🐍 **Backend Development:** Building web applications and REST APIs with Python, Django and Django REST Framework.
+- 🤖 **AI / ML:** Exploring machine learning concepts and AI-powered application development.
+- 📊 **Data Science:** Interested in data analysis, data-driven insights, visualization and predictive modelling.
+- ⚙️ **Systems & Tools:** Learning to build reliable applications with PostgreSQL, Redis, Celery and WebSockets.
+- 🚀 **My approach:** Learn the fundamentals, build projects, test ideas, improve continuously.
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">⚡ Tech Stack & Tools</h2>
 
 <div align="center">
 
-**Languages**
+**Programming & Web**
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python JavaScript HTML CSS"/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python JavaScript HTML CSS"/>
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=django,flask,fastapi,postgres,mysql,sqlite,redis" alt="Django Flask FastAPI PostgreSQL MySQL SQLite Redis"/>
+<img src="https://skillicons.dev/icons?i=django,flask,fastapi,postgres,mysql,sqlite,redis&theme=dark" alt="Django Flask FastAPI PostgreSQL MySQL SQLite Redis"/>
 
-**Tools & Frontend**
+**Data Science & AI / ML**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,vue" alt="Git GitHub Docker VS Code Vue"/>
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV"/>
+<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+
+**Developer Tools & Frontend**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,vue&theme=dark" alt="Git GitHub Docker VS Code Vue"/>
 
 </div>
 
-**Data & AI:** Pandas · NumPy · Scikit-learn · OpenCV  
-**Backend concepts:** REST APIs · Authentication · ORM · WebSockets · Background Tasks · Caching
-
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
+<p align="center">A few things I've built and deployed.</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📡 Signal Watch
-**Real-Time Analytics Monitoring Platform**
+<h3>📡 Signal Watch</h3>
+<strong>Real-Time Analytics Monitoring Platform</strong>
+<br/><br/>
+A real-time platform built around backend APIs, live updates and background processing.
 
-A real-time monitoring platform built with Django REST Framework, PostgreSQL, Redis, Celery and WebSockets.
-
-**Stack:** Django · DRF · PostgreSQL · Redis · Celery · WebSockets
-
-[🌐 Live Demo](https://real-time-analytics-monitoring-platform-3.onrender.com) · [💻 Source Code](https://github.com/addy-1922/REAL-TIME-ANALYTICS-MONITORING-PLATFORM)
+<strong>Highlights</strong>
+<ul>
+<li>Django REST Framework APIs</li>
+<li>PostgreSQL data storage</li>
+<li>Redis, Celery and WebSockets</li>
+<li>Automated test coverage</li>
+</ul>
+<strong>Stack:</strong> Python · Django · DRF · PostgreSQL · Redis · Celery · Channels
+<br/><br/>
+<a href="https://real-time-analytics-monitoring-platform-3.onrender.com">🌐 Live App</a> &nbsp;|&nbsp;
+<a href="https://github.com/addy-1922/REAL-TIME-ANALYTICS-MONITORING-PLATFORM">💻 Source Code</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🏋️ FitFlow
-**Gym Management System**
+<h3>🏋️ FitFlow</h3>
+<strong>Gym Management System</strong>
+<br/><br/>
+A Django web application designed to organize and manage gym operations through a web interface.
 
-A Django-based application to manage gym operations through a web interface.
-
-**Stack:** Python · Django · HTML · CSS
-
-[🌐 Live Demo](https://fitflow-1-9lyk.onrender.com) · [💻 Source Code](https://github.com/addy-1922/FitFlow)
+<strong>Highlights</strong>
+<ul>
+<li>Structured Django application</li>
+<li>Backend-driven web workflows</li>
+<li>Deployed application on Render</li>
+</ul>
+<strong>Stack:</strong> Python · Django · HTML · CSS
+<br/><br/>
+<a href="https://fitflow-1-9lyk.onrender.com">🌐 Live App</a> &nbsp;|&nbsp;
+<a href="https://github.com/addy-1922/FitFlow">💻 Source Code</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔗 URL Shortener
-**Simple URL Shortening Web App**
+<h3>🔗 URL Shortener</h3>
+<strong>URL Shortening Web Application</strong>
+<br/><br/>
+A lightweight web app that converts long URLs into shorter links with a simple interface.
 
-A lightweight URL shortener built using Django with a clean web interface.
-
-**Stack:** Python · Django · SQLite · HTML · CSS
-
-[🌐 Live Demo](https://url-shortener-xvsv.onrender.com) · [💻 Source Code](https://github.com/addy-1922/URL-SHORTENER)
+<strong>Highlights</strong>
+<ul>
+<li>Django-powered application</li>
+<li>URL shortening integration</li>
+<li>Simple and clean user interface</li>
+</ul>
+<strong>Stack:</strong> Python · Django · SQLite · HTML · CSS
+<br/><br/>
+<a href="https://url-shortener-xvsv.onrender.com/">🌐 Live App</a> &nbsp;|&nbsp;
+<a href="https://github.com/addy-1922/URL-SHORTENER">💻 Source Code</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 What I'm Working Towards
-
-Building reliable backend systems, creating useful AI-powered applications, and strengthening my software engineering fundamentals.
-
+<h3>🧭 What I'm Exploring</h3>
+<strong>My learning roadmap</strong>
+<br/><br/>
+<ul>
+<li>Building scalable Django and FastAPI backends</li>
+<li>Strengthening Data Structures & Algorithms</li>
+<li>Applying ML models to practical datasets</li>
+<li>Developing AI-powered web applications</li>
+<li>Learning deployment, testing and system design fundamentals</li>
+</ul>
 </td>
 </tr>
 </table>
 
 ---
 
-## 📊 GitHub Overview
+<h2 align="center">📈 GitHub Analytics</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=addy-1922&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=addy-1922&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=addy-1922&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=addy-1922&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=addy-1922&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<br/>
+
+<img width="72%" src="https://streak-stats.demolab.com?user=addy-1922&theme=tokyonight&hide_border=true&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub contribution streak"/>
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=addy-1922&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+<h2 align="center">🌱 Beyond the Code</h2>
 
 <div align="center">
 
-<a href="https://linkedin.com/in/aditya-naik-5a7b79317"><img src="https://img.shields.io/badge/LinkedIn-Aditya%20Naik-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/addy-1922"><img src="https://img.shields.io/badge/GitHub-addy--1922-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+**Build. Learn. Experiment. Repeat.**
+
+I believe strong engineering comes from understanding fundamentals and consistently applying them to real problems. I'm excited by the intersection of **backend engineering, AI/ML and Data Science**.
+
+<br/>
+
+<a href="https://linkedin.com/in/aditya-naik-5a7b79317"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/addy-1922"><img src="https://img.shields.io/badge/Explore%20my-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/></a>
 
 <br/><br/>
-<sub>Thanks for stopping by! ⭐ Feel free to explore my repositories.</sub>
+<sub>Thanks for visiting my profile! If something interests you, feel free to explore the repositories. ⭐</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2bd9ff,100:0b0a17&height=100&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:075985,100:090b1a&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
