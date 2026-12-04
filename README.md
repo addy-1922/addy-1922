@@ -43,33 +43,41 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
 
-<sub>Python Fundamentals · Python 2 vs Python 3 · Operators · Conditional Statements · for & while Loops · Nested & Multiple Loops · Lists & 2D Lists · Dictionaries · Sets · Strings · Tuples · Functions · *args & **kwargs · Variable Scope</sub>
+<sub>Python Fundamentals · Operators · Conditional Statements · Loops · Lists · Dictionaries · Sets · Strings · Tuples · Functions · *args & **kwargs · Variable Scope</sub>
 
 <br/><br/>
 
 **Object-Oriented Programming & Multithreading**
 
-<sub>Classes & Objects · Constructors · Class Variables & Methods · Inheritance · super() · Method Overriding · Static Methods · Class Methods · Thread Creation & Execution · Passing Arguments to Threads · Creating Threads Using Classes</sub>
+<sub>Classes & Objects · Constructors · Inheritance · super() · Method Overriding · Static & Class Methods · Thread Creation & Execution · Passing Arguments to Threads</sub>
 
 <br/><br/>
 
-**Django Web Development**
+**Django & Backend Development**
 
 <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django"/>
 
-<sub>Django Fundamentals · Project & App Structure · URLs & Views · Dynamic URL Patterns · HTML Templates & Context · Template Engine & Tags · Admin Interface · Middleware · User Authentication · Advanced Django Concepts · Web Scraping · Elasticsearch Integration · ASGI & WSGI</sub>
+<sub>Django Fundamentals · Project & App Structure · URLs & Views · Templates & Context · Admin Interface · Middleware · User Authentication · Web Scraping · Elasticsearch Integration · ASGI & WSGI</sub>
 
 <br/><br/>
 
 **Django REST Framework**
 
-<sub>Django REST Framework (DRF) · Serializers · Mixins · Authentication · ModelViewSets · ViewSet Actions · REST API Development</sub>
+<sub>DRF · Serializers · Mixins · Authentication · ModelViewSets · ViewSet Actions · REST API Development</sub>
 
 <br/><br/>
 
 **Background Processing, Messaging & WebSockets**
 
 <sub>Celery · RabbitMQ · Apache Kafka · WebSockets</sub>
+
+<br/><br/>
+
+**AI, Machine Learning & Data Science**
+
+<img src="https://skillicons.dev/icons?i=numpy,sklearn&theme=dark" alt="NumPy and scikit-learn"/>
+
+<sub>NumPy · Pandas · Matplotlib · Seaborn · Scikit-learn · Exploratory Data Analysis (EDA) · Data Cleaning · Data Preprocessing · Feature Engineering · Supervised & Unsupervised Learning · Regression · Classification · Clustering · Model Evaluation</sub>
 
 <br/><br/>
 
