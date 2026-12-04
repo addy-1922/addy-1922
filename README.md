@@ -146,20 +146,21 @@ A lightweight web app that converts long URLs into shorter links with a simple i
 
 ---
 
-<h2 align="center">📈 GitHub Analytics</h2>
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=addy-1922&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=addy-1922&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<a href="https://github.com/addy-1922?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-Explore-181717?style=for-the-badge&logo=github" alt="Explore public repositories"/></a>
+<img src="https://img.shields.io/github/followers/addy-1922?style=for-the-badge&logo=github&label=Followers&color=2563eb" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/addy-1922?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=Stars&color=0891b2" alt="GitHub stars"/>
 
-<br/>
+<br/><br/>
 
 <img width="72%" src="https://streak-stats.demolab.com?user=addy-1922&theme=tokyonight&hide_border=true&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub contribution streak"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=addy-1922&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/>
+<sub>Explore my <a href="https://github.com/addy-1922?tab=repositories">repositories</a> and <a href="https://github.com/addy-1922?tab=activity">recent activity</a> for the latest updates.</sub>
 
 </div>
 
