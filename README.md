@@ -25,13 +25,13 @@
   <em>Curious engineer. Backend builder. AI & Data Science enthusiast.</em>
 </p>
 
-I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who enjoys building practical software and exploring how data and intelligent systems can solve real-world problems.
+I'm a final-year **B.E. Electronics & Computer Engineering** student (2027), focused on Python backend development with a growing interest in machine learning and data science. I enjoy taking ideas from implementation to deployment and learning how reliable systems are built.
 
 - 🐍 **Backend Development:** Building web applications and REST APIs with Python, Django and Django REST Framework.
-- 🤖 **AI / ML:** Exploring machine learning concepts and AI-powered application development.
-- 📊 **Data Science:** Interested in data analysis, data-driven insights, visualization and predictive modelling.
-- ⚙️ **Systems & Tools:** Learning to build reliable applications with PostgreSQL, Redis, Celery and WebSockets.
-- 🚀 **My approach:** Learn the fundamentals, build projects, test ideas, improve continuously.
+- 🤖 **AI / ML:** Working with core machine-learning workflows, model training and evaluation.
+- 📊 **Data Science:** Exploring data cleaning, exploratory analysis, visualization and predictive modelling.
+- ⚙️ **Backend Systems:** Working with relational databases, caching, background tasks and real-time communication.
+- 🚀 **Engineering mindset:** Learn the fundamentals, build, test, deploy and iterate.
 
 ---
 
@@ -39,37 +39,31 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 <div align="center">
 
-**Python Programming & Core Concepts**
+**Languages & Programming**
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" alt="Python HTML CSS JavaScript"/>
 
-<sub>Python Fundamentals · Operators · Conditional Statements · Loops · Lists · Dictionaries · Sets · Strings · Tuples · Functions · *args & **kwargs · Variable Scope</sub>
-
-<br/><br/>
-
-**Object-Oriented Programming & Multithreading**
-
-<sub>Classes & Objects · Constructors · Inheritance · super() · Method Overriding · Static & Class Methods · Thread Creation & Execution · Passing Arguments to Threads</sub>
+<sub>Python · HTML · CSS · JavaScript · Data Structures · Functions · OOP · Multithreading</sub>
 
 <br/><br/>
 
-**Django & Backend Development**
+**Backend Development**
 
 <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django"/>
 
-<sub>Django Fundamentals · Project & App Structure · URLs & Views · Templates & Context · Admin Interface · Middleware · User Authentication · Web Scraping · Elasticsearch Integration · ASGI & WSGI</sub>
+<sub>Django · Project & App Structure · URL Routing · Views & Templates · Django Admin · Middleware · Authentication · ASGI & WSGI · Web Scraping · Elasticsearch Integration</sub>
 
 <br/><br/>
 
 **Django REST Framework**
 
-<sub>DRF · Serializers · Mixins · Authentication · ModelViewSets · ViewSet Actions · REST API Development</sub>
+<sub>Django REST Framework · REST API Design · Serializers · Mixins · Authentication · ModelViewSets · ViewSet Actions</sub>
 
 <br/><br/>
 
-**Background Processing, Messaging & WebSockets**
+**Databases, Caching & Asynchronous Systems**
 
-<sub>Celery · RabbitMQ · Apache Kafka · WebSockets</sub>
+<sub>PostgreSQL · MySQL · SQLite · Redis · Celery · RabbitMQ · Apache Kafka · Django Channels · WebSockets</sub>
 
 <br/><br/>
 
@@ -81,17 +75,11 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027) who 
 
 <br/><br/>
 
-**Testing, Deployment & Containerization**
+**Tools, Testing & Deployment**
 
-<sub>Load Testing · Django Application Deployment · Docker · Dockerizing Django Applications</sub>
+<img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Docker Git GitHub"/>
 
-<br/><br/>
-
-**SQL & Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="PostgreSQL MySQL SQLite"/>
-
-<sub>SQL Basics · Database Setup · Connecting Django with MySQL, PostgreSQL & Other Databases</sub>
+<sub>Git & GitHub · Docker · Load Testing · Application Deployment</sub>
 
 </div>
 
@@ -143,34 +131,33 @@ A Django web application designed to organize and manage gym operations through 
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔗 URL Shortener</h3>
-<strong>URL Shortening Web Application</strong>
+<h3>🧠 Medical Cost Prediction</h3>
+<strong>Machine Learning Web Application</strong>
 <br/><br/>
-A lightweight web app that converts long URLs into shorter links with a simple interface.
+A Django application that serves a trained regression model to estimate medical insurance charges from user-provided features.
 
 <strong>Highlights</strong>
 <ul>
-<li>Django-powered application</li>
-<li>URL shortening integration</li>
-<li>Simple and clean user interface</li>
+<li>Random Forest regression model</li>
+<li>Model integration with Django</li>
+<li>Prediction workflow through a web interface</li>
 </ul>
-<strong>Stack:</strong> Python · Django · SQLite · HTML · CSS
+<strong>Stack:</strong> Python · Django · Scikit-learn · Pandas
 <br/><br/>
-<a href="https://url-shortener-xvsv.onrender.com/">🌐 Live App</a> &nbsp;|&nbsp;
-<a href="https://github.com/addy-1922/URL-SHORTENER">💻 Source Code</a>
+<a href="https://medical-cost-predictions-app.onrender.com">🌐 Live App</a> &nbsp;|&nbsp;
+<a href="https://github.com/addy-1922/Medical-Cost-Predictions-App">💻 Source Code</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🧭 What I'm Exploring</h3>
-<strong>My learning roadmap</strong>
+<h3>🧭 Current Learning Focus</h3>
+<strong>Growing my engineering skills</strong>
 <br/><br/>
 <ul>
-<li>Building scalable Django and FastAPI backends</li>
+<li>Deepening Django and REST API fundamentals</li>
 <li>Strengthening Data Structures & Algorithms</li>
-<li>Applying ML models to practical datasets</li>
-<li>Developing AI-powered web applications</li>
-<li>Learning deployment, testing and system design fundamentals</li>
+<li>Practising end-to-end ML workflows and evaluation</li>
+<li>Learning production deployment, testing and system design</li>
 </ul>
 </td>
 </tr>
@@ -178,22 +165,22 @@ A lightweight web app that converts long URLs into shorter links with a simple i
 
 ---
 
-## ✨ What I Bring to a Project
+## ✨ How I Approach Engineering
 
 <div align="center">
 <table>
 <tr>
 <td align="center" width="33%">
-<h3>🧩 Backend Thinking</h3>
-Designing clean APIs, organizing application logic, and working with relational databases.
+<h3>🧩 Backend Foundations</h3>
+Building structured applications, designing APIs and working with relational databases.
 </td>
 <td align="center" width="33%">
-<h3>🧠 Data Curiosity</h3>
-Exploring datasets, finding patterns, and learning how machine learning can support decisions.
+<h3>🧠 Data & ML Curiosity</h3>
+Exploring datasets, learning model workflows and evaluating results.
 </td>
 <td align="center" width="33%">
-<h3>🚀 Builder Mindset</h3>
-Turning concepts into working projects, testing them, deploying them, and improving them.
+<h3>🚀 Build & Improve</h3>
+Turning concepts into working software, testing it and iterating from feedback.
 </td>
 </tr>
 </table>
