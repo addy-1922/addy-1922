@@ -49,9 +49,9 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027), foc
 
 **Backend Development**
 
-<img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django"/>
+<img src="https://skillicons.dev/icons?i=django,fastapi,flask&theme=dark" alt="Django FastAPI Flask"/>
 
-<sub>Django · Project & App Structure · URL Routing · Views & Templates · Django Admin · Middleware · Authentication · ASGI & WSGI · Web Scraping · Elasticsearch Integration</sub>
+<sub>Django · FastAPI · Flask · Project & App Structure · URL Routing · Views & Templates · Django Admin · Middleware · Authentication · ASGI & WSGI · Web Scraping · Elasticsearch Integration</sub>
 
 <br/><br/>
 
