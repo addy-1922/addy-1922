@@ -21,7 +21,7 @@
 <h2 align="center">👋 Hey there, I'm Aditya!</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/addy-1922/addy-1922/main/profile.gif" width="140" alt="Animated illustration of Aditya working at a computer" />
+  <img src="https://raw.githubusercontent.com/addy-1922/addy-1922/main/profile.gif" width="280" alt="Animated illustration of Aditya working at a computer" />
 </div>
 
 <p align="center">
@@ -235,7 +235,7 @@ I believe strong engineering comes from understanding fundamentals and consisten
 <br/>
 
 <a href="https://linkedin.com/in/aditya-naik-5a7b79317"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="https://github.com/addy-1922"><img src="https://img.shields.io/badge/Explore%20my-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/></a>
+<a href="https://github.com/addy-1922"><img src="https://img.shields.io/badge/Explore%20my-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
 
 <br/><br/>
 <sub>Thanks for visiting my profile! If something interests you, feel free to explore the repositories. ⭐</sub>
