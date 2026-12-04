@@ -146,6 +146,48 @@ A lightweight web app that converts long URLs into shorter links with a simple i
 
 ---
 
+## ✨ What I Bring to a Project
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>🧩 Backend Thinking</h3>
+Designing clean APIs, organizing application logic, and working with relational databases.
+</td>
+<td align="center" width="33%">
+<h3>🧠 Data Curiosity</h3>
+Exploring datasets, finding patterns, and learning how machine learning can support decisions.
+</td>
+<td align="center" width="33%">
+<h3>🚀 Builder Mindset</h3>
+Turning concepts into working projects, testing them, deploying them, and improving them.
+</td>
+</tr>
+</table>
+</div>
+
+<details>
+<summary><b>🛠️ My engineering mindset</b></summary>
+<br/>
+
+```python
+class Developer:
+    focus = ["Backend Engineering", "AI/ML", "Data Science"]
+
+    def learn(self, concept):
+        return self.build(concept)
+
+    def build(self, idea):
+        return self.test(idea)
+
+    def improve(self, feedback):
+        return "Learn • Build • Test • Improve"
+```
+</details>
+
+---
+
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
