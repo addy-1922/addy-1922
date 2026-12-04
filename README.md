@@ -166,6 +166,18 @@ A lightweight web app that converts long URLs into shorter links with a simple i
 
 ---
 
+<h2 align="center">🐍 My Contribution Snake</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/addy-1922/addy-1922/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/addy-1922/addy-1922/output/github-contribution-grid-snake.svg"/>
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/addy-1922/addy-1922/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
+</div>
+
+---
+
 <h2 align="center">🌱 Beyond the Code</h2>
 
 <div align="center">
