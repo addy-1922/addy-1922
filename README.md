@@ -20,6 +20,10 @@
 
 <h2 align="center">👋 Hey there, I'm Aditya!</h2>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/addy-1922/addy-1922/main/profile.gif" width="140" alt="Animated illustration of Aditya working at a computer" />
+</div>
+
 <p align="center">
   <em>Curious engineer. Backend builder. AI & Data Science enthusiast.</em>
 </p>
