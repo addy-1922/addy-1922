@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090b1a,35:172554,70:075985,100:06b6d4&height=220&section=header&text=ADITYA%20NAIK&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Python%20Backend%20Developer%20%7C%20AI%2FML%20%26%20Data%20Science%20Enthusiast&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Aditya Naik banner"/>
+<img src="https://raw.githubusercontent.com/addy-1922/addy-1922/main/profile-banner.svg" width="100%" alt="Aditya Naik — Python Backend Developer and AI/ML & Data Science Enthusiast"/>
 
 <a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+the+backend+behind+useful+products;Python+%7C+Django+%7C+REST+APIs+%7C+FastAPI;AI%2FML+%26+Data+Science+Enthusiast;Turning+data+and+ideas+into+working+solutions;Always+learning.+Always+building." alt="Typing animation"/>
