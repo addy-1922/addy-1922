@@ -90,26 +90,6 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027), foc
 <tr>
 <td width="50%" valign="top">
 
-<h3>📡 Signal Watch</h3>
-<strong>Real-Time Analytics Monitoring Platform</strong>
-<br/><br/>
-A real-time platform built around backend APIs, live updates and background processing.
-
-<strong>Highlights</strong>
-<ul>
-<li>Django REST Framework APIs</li>
-<li>PostgreSQL data storage</li>
-<li>Redis, Celery and WebSockets</li>
-<li>Automated test coverage</li>
-</ul>
-<strong>Stack:</strong> Python · Django · DRF · PostgreSQL · Redis · Celery · Channels
-<br/><br/>
-<a href="https://real-time-analytics-monitoring-platform-3.onrender.com">🌐 Live App</a> &nbsp;|&nbsp;
-<a href="https://github.com/addy-1922/REAL-TIME-ANALYTICS-MONITORING-PLATFORM">💻 Source Code</a>
-
-</td>
-<td width="50%" valign="top">
-
 <h3>🏋️ FitFlow</h3>
 <strong>Gym Management System</strong>
 <br/><br/>
