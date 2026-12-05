@@ -107,8 +107,6 @@ A Django web application designed to organize and manage gym operations through 
 <a href="https://github.com/addy-1922/FitFlow">💻 Source Code</a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <h3>🧠 Medical Cost Prediction</h3>
@@ -128,6 +126,27 @@ A Django application that serves a trained regression model to estimate medical 
 <a href="https://github.com/addy-1922/Medical-Cost-Predictions-App">💻 Source Code</a>
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔗 URL Shortener</h3>
+<strong>URL Shortening Web Application</strong>
+<br/><br/>
+A lightweight Django application that converts long URLs into shorter, shareable links.
+
+<strong>Highlights</strong>
+<ul>
+<li>Short-link generation workflow</li>
+<li>Redirects users to the original URL</li>
+<li>Deployed application on Render</li>
+</ul>
+<strong>Stack:</strong> Python · Django · HTML · CSS · SQLite
+<br/><br/>
+<a href="https://url-shortener-xvsv.onrender.com">🌐 Live App</a> &nbsp;|&nbsp;
+<a href="https://github.com/addy-1922/URL-SHORTENER">💻 Source Code</a>
+
+</td>
 <td width="50%" valign="top">
 
 <h3>🧭 Current Learning Focus</h3>
@@ -139,6 +158,7 @@ A Django application that serves a trained regression model to estimate medical 
 <li>Practising end-to-end ML workflows and evaluation</li>
 <li>Learning production deployment, testing and system design</li>
 </ul>
+
 </td>
 </tr>
 </table>
