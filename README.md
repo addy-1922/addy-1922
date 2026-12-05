@@ -39,47 +39,62 @@ I'm a final-year **B.E. Electronics & Computer Engineering** student (2027), foc
 
 <div align="center">
 
-**Languages & Programming**
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" alt="Python HTML CSS JavaScript"/>
+### 🐍 Languages & Core
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" alt="Python, HTML, CSS and JavaScript"/>
 
-<sub>Python · HTML · CSS · JavaScript · Data Structures · Functions · OOP · Multithreading</sub>
+<sub>Python · JavaScript · HTML5 · CSS3 · OOP · Data Structures</sub>
 
-<br/><br/>
+</td>
+<td align="center" width="50%" valign="top">
 
-**Backend Development**
+### ⚙️ Python Backend
+<img src="https://skillicons.dev/icons?i=django,fastapi,flask&theme=dark" alt="Django, FastAPI and Flask"/>
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,flask&theme=dark" alt="Django FastAPI Flask"/>
+<sub>Django · Django REST Framework · FastAPI · Flask · REST API Design · Authentication · Web Scraping</sub>
 
-<sub>Django · FastAPI · Flask · Project & App Structure · URL Routing · Views & Templates · Django Admin · Middleware · Authentication · ASGI & WSGI · Web Scraping · Elasticsearch Integration</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
 
-<br/><br/>
+### 🗄️ Databases & Backend Systems
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite and Redis"/>
 
-**Django REST Framework**
+<sub>PostgreSQL · MySQL · SQLite · Redis · Celery · Django Channels · WebSockets</sub>
 
-<sub>Django REST Framework · REST API Design · Serializers · Mixins · Authentication · ModelViewSets · ViewSet Actions</sub>
+</td>
+<td align="center" width="50%" valign="top">
 
-<br/><br/>
-
-**Databases, Caching & Asynchronous Systems**
-
-<sub>PostgreSQL · MySQL · SQLite · Redis · Celery · RabbitMQ · Apache Kafka · Django Channels · WebSockets</sub>
-
-<br/><br/>
-
-**AI, Machine Learning & Data Science**
-
+### 🤖 AI, Machine Learning & Data Science
 <img src="https://skillicons.dev/icons?i=numpy,sklearn&theme=dark" alt="NumPy and scikit-learn"/>
 
-<sub>NumPy · Pandas · Matplotlib · Seaborn · Scikit-learn · Exploratory Data Analysis (EDA) · Data Cleaning · Data Preprocessing · Feature Engineering · Supervised & Unsupervised Learning · Regression · Classification · Clustering · Model Evaluation</sub>
+<sub>NumPy · Pandas · Matplotlib · Seaborn · Scikit-learn · EDA · Data Cleaning · Feature Engineering · Regression · Classification · Clustering · Model Evaluation</sub>
 
-<br/><br/>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
 
-**Tools, Testing & Deployment**
+### 🧰 Tools & Deployment
+<img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" alt="Git, GitHub and Docker"/>
 
-<img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Docker Git GitHub"/>
+<sub>Git · GitHub · Docker · Application Deployment</sub>
 
-<sub>Git & GitHub · Docker · Load Testing · Application Deployment</sub>
+</td>
+<td align="center" width="50%" valign="top">
+
+### 🔌 API Development
+<img src="https://img.shields.io/badge/REST%20APIs-Design%20%26%20Integration-0EA5E9?style=for-the-badge" alt="REST API development"/>
+
+<sub>Serializers · ViewSets · API Authentication · Pagination · Filtering · API Testing</sub>
+
+</td>
+</tr>
+</table>
 
 </div>
 
